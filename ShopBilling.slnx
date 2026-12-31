@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ShopBilling.App/ShopBilling.App.csproj" />
+    <Project Path="src/ShopBilling.Core/ShopBilling.Core.csproj" />
+  </Folder>
+</Solution>
